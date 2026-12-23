@@ -1,6 +1,13 @@
 package com.banking.accountservice.entity;
 
-public class AccountStatus {
+/**
+ * Account Lifecycle status
+ */
 
+public enum AccountStatus {
+
+    ACTIVE,
+    BLOCKED,
+    CLOSED
 
 }
