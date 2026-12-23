@@ -1,2 +1,8 @@
 
-**/target/ .idea/ *.class .env *.log .DS_Store *.iml
+**/target/
+.idea/
+*.class
+*.env
+*.log
+.DS_Store
+*.iml

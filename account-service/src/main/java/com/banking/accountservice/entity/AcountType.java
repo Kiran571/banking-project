@@ -1,6 +1,8 @@
 package com.banking.accountservice.entity;
 
-public class AcountType {
-
+public enum AcountType {
+    SAVINGS,
+    CURRENT,
+    FIXED_DEPOSIT
 
 }
